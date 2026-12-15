@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-ivory: #FAF5ED;
+    --card-alabaster: #FFFFFF;
+    --border-warm: #E8DEC8;
+    --burgundy: #4A0E12;
+    --burgundy-hover: #370A0D;
+    --accent-text: #FAF5ED;
+    --powder-blue: #9BB5C4;
+    --butter-gold: #E5B869;
+    --terracotta: #C29577;
+    --text-main: #2C241E;
+    --text-muted: #6B5B52;
+  }
+
+  .dark {
+    --bg-ivory: #161412;
+    --card-alabaster: #201D1A;
+    --border-warm: #3D352E;
+    --burgundy: #E5B869;
+    --burgundy-hover: #F0CB7E;
+    --accent-text: #161412;
+    --powder-blue: #89A4B2;
+    --butter-gold: #D4A355;
+    --terracotta: #B08265;
+    --text-main: #F4EFEA;
+    --text-muted: #B5A89E;
+  }
+
+  body {
+    background-color: var(--bg-ivory);
+    color: var(--text-main);
+    font-family: 'Lora', Georgia, serif;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
+
+/* Live Named Theme Token Bindings */
+[data-theme] .bg-\[\#FAF5ED\],
+[data-theme] .dark\:bg-\[\#161412\]:is(.dark *) {
+  background-color: var(--bg-ivory) !important;
+}
+
+[data-theme] .bg-white,
+[data-theme] .dark\:bg-\[\#201D1A\]:is(.dark *) {
+  background-color: var(--card-alabaster) !important;
+}
+
+[data-theme] .bg-white\/85,
+[data-theme] .dark\:bg-\[\#201D1A\]\/85:is(.dark *),
+[data-theme] .bg-white\/40,
+[data-theme] .dark\:bg-\[\#201D1A\]\/40:is(.dark *) {
+  background-color: var(--card-alabaster) !important;
+}
+
+[data-theme] .border-\[\#E8DEC8\],
+[data-theme] .dark\:border-\[\#3D352E\]:is(.dark *) {
+  border-color: var(--border-warm) !important;
+}
+
+[data-theme] .bg-\[\#4A0E12\] {
+  background-color: var(--burgundy) !important;
+  color: var(--accent-text) !important;
+}
+
+[data-theme] .hover\:bg-\[\#370A0D\]:hover {
+  background-color: var(--burgundy-hover) !important;
+}
+
+[data-theme] .text-\[\#4A0E12\],
+[data-theme] .dark\:text-\[\#F4EFEA\]:is(.dark *) {
+  color: var(--text-main) !important;
+}
+
+[data-theme] .dark\:text-\[\#E5B869\]:is(.dark *) {
+  color: var(--butter-gold) !important;
+}
+
+[data-theme] .text-\[\#2C241E\] {
+  color: var(--text-main) !important;
+}
+
+[data-theme] .text-\[\#6B5B52\],
+[data-theme] .dark\:text-\[\#B5A89E\]:is(.dark *) {
+  color: var(--text-muted) !important;
+}
+
+[data-theme] .text-\[\#C29577\] {
+  color: var(--terracotta) !important;
+}
+
+[data-theme] .border-\[\#E5B869\] {
+  border-color: var(--butter-gold) !important;
+}
+
+.font-display {
+  font-family: 'Cinzel Decorative', 'Cormorant Garamond', serif;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Custom scrollbars for scholarly aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.03);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--terracotta);
+  border-radius: 4px;
+}

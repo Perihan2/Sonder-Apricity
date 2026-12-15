@@ -1,0 +1,6 @@
+{
+  "name": "Aethel Study by Sonder Apricity Studio",
+  "description": "A refined scholarly productivity and study companion app featuring zero-state data tracking, Pomodoro focus timer, 5-minute challenges, Wheel of Life balance, habits, finance management, and an AI Check-In Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
